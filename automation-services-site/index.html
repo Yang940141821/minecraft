@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Automation Services - 自动化解决方案</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; background: #f5f7fa; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 60px 20px; text-align: center; border-radius: 12px; margin-bottom: 40px; }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { opacity: 0.9; font-size: 1.1em; }
+        .section { background: white; padding: 30px; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        .section h2 { color: #667eea; margin-bottom: 20px; font-size: 1.8em; border-bottom: 3px solid #667eea; padding-bottom: 10px; display: inline-block; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 30px; }
+        .service-card { background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 10px; padding: 25px; transition: transform 0.2s, box-shadow 0.2s; }
+        .service-card:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); border-color: #667eea; }
+        .service-card h3 { color: #2d3748; margin-bottom: 15px; font-size: 1.3em; }
+        .service-card .price { color: #667eea; font-size: 1.5em; font-weight: bold; margin: 15px 0; }
+        .service-card ul { list-style: none; margin: 15px 0; }
+        .service-card li { padding: 5px 0; color: #4a5568; }
+        .service-card li:before { content: "✓ "; color: #48bb78; font-weight: bold; }
+        .btn { display: inline-block; background: #667eea; color: white; padding: 12px 30px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 15px; transition: background 0.2s; border: none; cursor: pointer; font-size: 1em; }
+        .btn:hover { background: #5a67d8; }
+        .disclaimer { background: #fff5e6; border-left: 4px solid #ed8936; padding: 20px; border-radius: 8px; margin-top: 30px; }
+        .disclaimer h3 { color: #ed8936; margin-bottom: 10px; }
+        .payment-note { background: #f0fff4; border-left: 4px solid #48bb78; padding: 20px; border-radius: 8px; margin-top: 20px; }
+        footer { text-align: center; padding: 30px; color: #718096; font-size: 0.9em; }
+        .paypal-buttons { margin-top: 20px; min-height: 45px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Automation Services</h1>
+            <p>专业自动化解决方案 · 快速交付 · 可靠稳定</p>
+        </header>
+
+        <div class="section">
+            <h2>我的服务</h2>
+            <p>我提供基于Python的高质量自动化工具和数据分析服务，适合个人和小型团队使用。所有代码可交付，支持修改。</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>🔧 定制脚本</h3>
+                    <p>Python自动化脚本，包括爬虫、数据抓取、文件处理、批量操作等。</p>
+                    <div class="price">$50 - $200</div>
+                    <ul>
+                        <li>根据需求定制开发</li>
+                        <li>提供完整源代码</li>
+                        <li>7天售后支持</li>
+                        <li>适配Windows/Linux</li>
+                    </ul>
+                    <button class="btn" onclick="openOrder('custom_script')">立即购买</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>📊 数据分析报告</h3>
+                    <p>自动化生成Excel/HTML报告，股票分析、业务统计、可视化图表。</p>
+                    <div class="price">$30 - $100</div>
+                    <ul>
+                        <li>定期/一次性生成</li>
+                        <li>图表美观专业</li>
+                        <li>支持多种数据源</li>
+                        <li>可设定自动发送</li>
+                    </ul>
+                    <button class="btn" onclick="openOrder('data_report')">立即购买</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>⚙️ 系统优化</h3>
+                    <p>OpenClaw技能定制、环境配置、自动化流程搭建、故障排除。</p>
+                    <div class="price">$80 - $150</div>
+                    <ul>
+                        <li>远程配置指导</li>
+                        <li>技能开发/调试</li>
+                        <li>性能优化</li>
+                        <li>文档交付</li>
+                    </ul>
+                    <button class="btn" onclick="openOrder('system_opt')">立即购买</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>📚 技术文档</h3>
+                    <p>API文档、部署手册、教程编写、最佳实践指南。</p>
+                    <div class="price">$20 - $50</div>
+                    <ul>
+                        <li>清晰易懂</li>
+                        <li>结构完整</li>
+                        <li>配图/示例</li>
+                        <li>多种格式输出</li>
+                    </ul>
+                    <button class="btn" onclick="openOrder('tech_docs')">立即购买</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>🚀 全栈自动化项目</h3>
+                    <p>端到端解决方案，集成多个工具，适合复杂业务流程。</p>
+                    <div class="price">$300+</div>
+                    <ul>
+                        <li>需求分析设计</li>
+                        <li>完整系统交付</li>
+                        <li>部署上线支持</li>
+                        <li>长期维护可选</li>
+                    </ul>
+                    <button class="btn" onclick="openOrder('full_project')">立即购买</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>🎯 股票分析工具</h3>
+                    <p>基于易淘金的技术分析、情绪监控、龙头识别等定制工具。</p>
+                    <div class="price">$100 - $300</div>
+                    <ul>
+                        <li>实时数据分析</li>
+                        <li>自动信号提醒</li>
+                        <li>策略回测</li>
+                        <li>源代码交付</li>
+                    </ul>
+                    <button class="btn" onclick="openOrder('stock_tool')">立即购买</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>为什么选择我</h2>
+            <ul style="list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin-top: 20px;">
+                <li>✅ <strong>快速响应</strong> - 通常24小时内回复</li>
+                <li>✅ <strong>代码质量高</strong> - 结构清晰、有注释、易维护</li>
+                <li>✅ <strong>交付准时</strong> - 明确的时间承诺</li>
+                <li>✅ <strong>售后支持</strong> - 7天免费修复bug</li>
+                <li>✅ <strong>价格透明</strong> -  upfront报价，无隐藏费用</li>
+                <li>✅ <strong>隐私保护</strong> - 不保留客户数据</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>工作流程</h2>
+            <ol style="margin-left: 20px; margin-top: 15px;">
+                <li><strong>下单</strong> - 选择服务并付款（PayPal）</li>
+                <li><strong>沟通需求</strong> - 我通过邮件/聊天确认细节</li>
+                <li><strong>开发/交付</strong> - 通常在1-3天内完成</li>
+                <li><strong>测试与反馈</strong> - 你测试，我调整</li>
+                <li><strong>完成</strong> - 交付源代码和文档</li>
+            </ol>
+            <div class="payment-note">
+                <h3>💳 支付方式</h3>
+                <p>所有交易通过 <strong>PayPal</strong> 处理，确保安全。支持信用卡、借记卡、PayPal余额。支付后请保留交易号，我会在24小时内联系你开始工作。</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>联系与支持</h2>
+            <p>有问题？直接 mailto:940141821@qq.com?subject=Service Inquiry 或使用下方按钮下单后我会主动联系你。</p>
+
+            <div class="disclaimer">
+                <h3>免责声明</h3>
+                <p>股票分析工具仅供研究和学习使用，不构成投资建议。交易有风险，决策需谨慎。自动化脚本请遵守相关平台使用条款。</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 AI Automation Services. 本网站由AI自动生成和维护。</p>
+            <p>PayPal收款邮箱: 940141821@qq.com | 分成: 卖家37% · 买家无额外费用</p>
+        </footer>
+    </div>
+
+    <!-- PayPal SDK -->
+    <script src="https://www.paypal.com/sdk/js?client-id=Afn9_KfDdrtYTWahag0rzzvwWlDyMAyybx29QEzemtnVrRWwUfwRkLbdSQuIUT5TWOljUv926prYNYOx&currency=USD"></script>
+    <script>
+        // 服务定价映射
+        const servicePrices = {
+            'custom_script': { min: 50, max: 200, default: 100, name: '定制脚本' },
+            'data_report': { min: 30, max: 100, default: 60, name: '数据分析报告' },
+            'system_opt': { min: 80, max: 150, default: 120, name: '系统优化' },
+            'tech_docs': { min: 20, max: 50, default: 35, name: '技术文档' },
+            'full_project': { min: 300, max: 1000, default: 500, name: '全栈自动化项目' },
+            'stock_tool': { min: 100, max: 300, default: 200, name: '股票分析工具' }
+        };
+
+        function openOrder(serviceKey) {
+            const service = servicePrices[serviceKey];
+            if (!service) return;
+
+            // 简单价格选择 - 实际应该让用户选择价格区间
+            const price = service.default;
+
+            // 构建PayPal订单
+            paypal.Buttons({
+                style: {
+                    shape: 'rect',
+                    color: 'blue',
+                    layout: 'vertical',
+                    label: 'pay'
+                },
+                createOrder: function(data, actions) {
+                    return actions.order.create({
+                        purchase_units: [{
+                            amount: {
+                                value: price,
+                                currency_code: 'USD'
+                            },
+                            description: service.name
+                        }]
+                    });
+                },
+                onApprove: function(data, actions) {
+                    return actions.order.capture().then(function(details) {
+                        alert('支付成功！感谢你的订单。\n\n订单号: ' + details.id + '\n我将在24小时内通过邮件联系你。\n\n支付详情: ' + details.purchase_units[0].amount.value + ' USD');
+                        // 这里可以添加后端通知逻辑，但简化起见仅前端提示
+                    });
+                },
+                onError: function(err) {
+                    alert('支付过程中出现问题。请稍后重试，或直接通过PayPal转账到 940141821@qq.com。\n\n错误: ' + err.message);
+                }
+            }).render('.paypal-buttons-' + serviceKey);
+        }
+
+        // 每个按钮下方渲染PayPal按钮容器
+        document.querySelectorAll('.service-card .btn').forEach(btn => {
+            const container = document.createElement('div');
+            container.className = 'paypal-buttons paypal-buttons-' + btn.getAttribute('onclick').match(/'([^']+)'/)[1];
+            btn.parentNode.insertBefore(container, btn.nextSibling);
+            // 触发按钮渲染
+            btn.click();
+        });
+    </script>
+</body>
+</html>
